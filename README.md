@@ -99,6 +99,16 @@ Results from the original notebook evaluation:
 
 Precision, recall and F1-score in this comparison are calculated for the positive class.
 
+## Model Evaluation
+
+### Model Comparison
+
+![Model Comparison](assets/model_comparison.png)
+
+### Confusion Matrix
+
+![Confusion Matrix](assets/confusion_matrix.png)
+
 ### Selected model
 
 **TF-IDF + Logistic Regression**
@@ -144,6 +154,10 @@ Users can enter a movie review and receive a predicted sentiment.
 - Streamlit
 
 ## Project Structure
+
+## Application Preview
+
+![IMDb Sentiment Analysis App](assets/app_preview.png)
 
 ```text
 IMDb-Sentiment-Analysis/
