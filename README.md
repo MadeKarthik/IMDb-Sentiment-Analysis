@@ -2,6 +2,10 @@
 
 A Natural Language Processing (NLP) and Machine Learning project that classifies movie reviews as **positive** or **negative** using the IMDb Large Movie Review Dataset.
 
+## Live Demo
+
+🚀 [Try IMDb Sentiment Analysis](YOUR_STREAMLIT_APP_URL)
+
 ## Project Overview
 
 This project explores how machine learning algorithms can understand textual movie reviews and classify their sentiment.
